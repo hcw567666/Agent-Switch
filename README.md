@@ -76,3 +76,7 @@ Codex 接入时会把分配规则写进 `AGENTS.md`。其他客户端可以把�
 [各客户端的配置位置、升级和排错](docs/clients.md) · [Windows 打包和自动测试](docs/build.md)
 
 模型配置、授权和调用记录存在 `~/.agent-switch/state.sqlite3`。API Key 也以明文存在这里，分享项目时把这个文件留在本机。
+
+## 许可证
+
+[MIT](LICENSE) © 2026 hcw567666 · [客户端图标授权](desktop/icons/LICENSE.txt)

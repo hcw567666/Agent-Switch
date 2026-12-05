@@ -63,3 +63,7 @@ Codex では接続時に `AGENTS.md` にルールを書き込みます。ほか�
 [設定場所・更新・トラブル対応](docs/clients.md) · [ビルドとテスト](docs/build.md)
 
 `~/.agent-switch/state.sqlite3` には設定や履歴とともに API キーが平文で保存されます。このファイルは手元に置いてください。
+
+## ライセンス
+
+[MIT](LICENSE) © 2026 hcw567666 · [アプリアイコンのライセンス](desktop/icons/LICENSE.txt)

@@ -17,4 +17,5 @@ $lib="$wv/lib/net462/Microsoft.Web.WebView2"
 Copy-Item "$lib.Core.dll","$lib.WinForms.dll","$wv/runtimes/win-x64/native/WebView2Loader.dll","$wv/LICENSE.txt","$wv/NOTICE.txt" $out
 & "$env:windir/Microsoft.NET/Framework64/v4.0.30319/csc.exe" /nologo /target:winexe /platform:x64 /win32manifest:desktop\app.manifest /win32icon:desktop\app.ico "/out:$out/Agent Switch.exe" "/reference:$lib.Core.dll" "/reference:$lib.WinForms.dll" desktop\Window.cs
 if($LASTEXITCODE){throw 'Window build failed'}
+Copy-Item -LiteralPath "$PSScriptRoot/../LICENSE" -Destination "$out/Agent-Switch-LICENSE.txt" -Force
 Compress-Archive -LiteralPath $out -DestinationPath dist/Agent-Switch-Windows-x64.zip -Force

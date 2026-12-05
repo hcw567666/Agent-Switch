@@ -65,3 +65,7 @@ Codex setup adds routing instructions to `AGENTS.md`. For other clients, copy th
 [Configuration, upgrades and troubleshooting](docs/clients.md) · [Build and test](docs/build.md)
 
 Keep `~/.agent-switch/state.sqlite3` private. It stores API keys in plain text alongside provider settings, grants and usage history.
+
+## License
+
+[MIT](LICENSE) © 2026 hcw567666 · [Client icon license](desktop/icons/LICENSE.txt)
