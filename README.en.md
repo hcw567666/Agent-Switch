@@ -8,7 +8,9 @@ I’d ask Codex where a function was called and watch it spend part of my quota 
 
 Agent Switch gives each coding agent its own pool of models. Pin a model to a task level or let the router pick one based on capability and cost.
 
-**Windows x64** · Download the ZIP from GitHub Releases, extract it and open `Agent Switch.exe`. The UI is in Chinese. The setup steps below use the labels you’ll see on screen.
+**[Download for Windows (x64)](https://github.com/hcw567666/Agent-Switch/releases/latest/download/Agent-Switch-Windows-x64.zip)** · [Release notes](https://github.com/hcw567666/Agent-Switch/releases/latest)
+
+Extract the ZIP and open `Agent Switch.exe`. The interface is in Chinese. The setup steps below use the labels shown in the app.
 
 [Connect a client](docs/clients.md) · [Run from source](docs/build.md) · [View the app list](docs/apps.png)
 

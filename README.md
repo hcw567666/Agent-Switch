@@ -8,7 +8,9 @@
 
 所以我做了 Agent Switch。把 API 接进来，哪个 Agent 能用哪些模型、什么难度的活交给谁，都可以自己定。懒得一个个选，就开智能调度。
 
-**Windows x64**　从 GitHub Releases 下载 `Agent-Switch-Windows-x64.zip`，完整解压后双击 `Agent Switch.exe`。
+**[下载 Windows 版 (x64)](https://github.com/hcw567666/Agent-Switch/releases/latest/download/Agent-Switch-Windows-x64.zip)** · [版本说明](https://github.com/hcw567666/Agent-Switch/releases/latest)
+
+完整解压后双击 `Agent Switch.exe`。
 
 [接入各个 Agent](docs/clients.md) · [从源码运行](docs/build.md) · [查看应用列表](docs/apps.png)
 

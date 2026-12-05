@@ -8,7 +8,9 @@
 
 アプリごとに、使っていいモデルを選べます。難易度ごとに担当を固定してもいいし、能力と料金を見て自動で選ばせても構いません。
 
-**Windows x64 版**は GitHub Releases から ZIP をダウンロードし、展開して `Agent Switch.exe` を開いてください。画面は中国語です。以下の手順では画面と同じ表記を使っています。
+**[Windows 版をダウンロード (x64)](https://github.com/hcw567666/Agent-Switch/releases/latest/download/Agent-Switch-Windows-x64.zip)** · [リリースノート](https://github.com/hcw567666/Agent-Switch/releases/latest)
+
+ZIP を展開し、`Agent Switch.exe` を開いてください。画面は中国語です。以下の手順では画面と同じ表記を使っています。
 
 [接続設定](docs/clients.md) · [ソースから起動](docs/build.md) · [アプリ一覧](docs/apps.png)
 
