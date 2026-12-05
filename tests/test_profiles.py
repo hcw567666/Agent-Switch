@@ -49,6 +49,21 @@ class Profiles(unittest.TestCase):
         router.grant("p",str(self.project),remove=True)
         self.assertEqual(self.route("pi")["action"],"parent")
 
+    def test_revoke_equivalent_path_preserves_other_grants(self):
+        other = self.project.parent / "other"
+        other.mkdir()
+        router.grant("p", str(other))
+        alias = other / ".." / self.project.name
+        router.grant("p", str(alias), remove=True)
+        self.assertEqual(self.route("pi")["action"], "parent")
+        self.assertEqual(router.route(str(other), 2)["action"], "external")
+
+    def test_revoke_deleted_directory(self):
+        saved = str(self.project.resolve())
+        self.project.rmdir()
+        router.grant("p", saved, remove=True)
+        self.assertEqual(router.public_state()["grants"], [])
+
     def test_missing_pin_does_not_switch_models(self):
         router.save_profile("claude",pins={"2":"exact"})
         router.delete("model","exact")

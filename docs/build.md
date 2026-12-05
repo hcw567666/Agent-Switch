@@ -41,6 +41,6 @@ Upload `dist/Agent-Switch-Windows-x64.zip` as a GitHub Release asset. Keep the e
 
 ## 发布 Windows 版
 
-也可以在 GitHub Actions 里手动运行 **Windows desktop**。下载构建产物后，取出里面的 `Agent-Switch-Windows-x64.zip` 上传到 Release。发布说明见 [v0.4.1](release-0.4.1.md)。
+也可以在 GitHub Actions 里手动运行 **Windows desktop**。下载构建产物后，取出里面的 `Agent-Switch-Windows-x64.zip` 上传到 Release。发布说明见 [v0.4.2](release-0.4.2.md)。
 
 客户端图标来自 [Lobe Icons](https://github.com/lobehub/lobe-icons)，授权见[图标目录](../desktop/icons/LICENSE.txt)。

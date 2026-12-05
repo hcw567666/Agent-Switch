@@ -165,7 +165,14 @@ def grant(pid, root, remove=False, all_projects=False):
         target = project_path(root)
     with db() as c:
         if remove:
-            c.execute('DELETE FROM grants WHERE provider=? AND root=?', (pid,target))
+            # Exact matches also cover deleted folders and the all-projects grant.
+            delete_sql = "DELETE FROM grants WHERE provider=? AND root=?"
+            removed = c.execute(delete_sql, (pid, target)).rowcount
+            if not removed and target != ALL:
+                # Match project_path() even when Windows supplied an 8.3 alias.
+                path = Path(target).expanduser()
+                if path.is_absolute():
+                    c.execute(delete_sql, (pid, str(path.resolve())))
         else:
             c.execute('INSERT OR IGNORE INTO grants VALUES(?,?)', (pid,target))
 
