@@ -1,0 +1,28 @@
+name: Windows desktop
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Build Windows x64
+        shell: pwsh
+        run: |
+          python -m venv .venv
+          .venv\Scripts\python -m pip install -r requirements.txt pyinstaller
+          ./desktop/build.ps1
+      - name: Test packaged MCP
+        shell: pwsh
+        run: |
+          $env:AGENT_SWITCH_TEST_BINARY = "$PWD\dist\Agent Switch\engine\switch-core.exe"
+          .venv\Scripts\python -m unittest discover -s tests -v
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Agent-Switch-Windows-x64
+          path: dist/Agent-Switch-Windows-x64.zip
+          if-no-files-found: error
